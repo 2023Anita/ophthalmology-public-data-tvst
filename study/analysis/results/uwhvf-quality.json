@@ -1,0 +1,8 @@
+{
+  "threshold_db": 40,
+  "visits_above_threshold": 38,
+  "eyes_with_test_above_threshold": 34,
+  "maximum_ms_db": 49.4061538461538,
+  "high_ms_in_prefix_at_alert": 0,
+  "high_ms_in_primary_eligible_window": 0
+}

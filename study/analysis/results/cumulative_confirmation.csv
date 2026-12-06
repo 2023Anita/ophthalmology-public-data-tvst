@@ -1,0 +1,301 @@
+cohort,month,scenario,eyes,confirmed
+UWHVF,0,original,48,0
+UWHVF,0,omit_first,48,0
+UWHVF,0,omit_second,48,0
+UWHVF,1,original,48,0
+UWHVF,1,omit_first,48,0
+UWHVF,1,omit_second,48,0
+UWHVF,2,original,48,1
+UWHVF,2,omit_first,48,0
+UWHVF,2,omit_second,48,1
+UWHVF,3,original,48,3
+UWHVF,3,omit_first,48,0
+UWHVF,3,omit_second,48,3
+UWHVF,4,original,48,7
+UWHVF,4,omit_first,48,0
+UWHVF,4,omit_second,48,7
+UWHVF,5,original,48,12
+UWHVF,5,omit_first,48,0
+UWHVF,5,omit_second,48,12
+UWHVF,6,original,48,15
+UWHVF,6,omit_first,48,0
+UWHVF,6,omit_second,48,15
+UWHVF,7,original,48,15
+UWHVF,7,omit_first,48,0
+UWHVF,7,omit_second,48,15
+UWHVF,8,original,48,18
+UWHVF,8,omit_first,48,3
+UWHVF,8,omit_second,48,18
+UWHVF,9,original,48,19
+UWHVF,9,omit_first,48,6
+UWHVF,9,omit_second,48,19
+UWHVF,10,original,48,20
+UWHVF,10,omit_first,48,6
+UWHVF,10,omit_second,48,20
+UWHVF,11,original,48,24
+UWHVF,11,omit_first,48,7
+UWHVF,11,omit_second,48,24
+UWHVF,12,original,48,27
+UWHVF,12,omit_first,48,9
+UWHVF,12,omit_second,48,27
+UWHVF,13,original,48,32
+UWHVF,13,omit_first,48,9
+UWHVF,13,omit_second,48,32
+UWHVF,14,original,48,35
+UWHVF,14,omit_first,48,11
+UWHVF,14,omit_second,48,35
+UWHVF,15,original,48,36
+UWHVF,15,omit_first,48,13
+UWHVF,15,omit_second,48,36
+UWHVF,16,original,48,37
+UWHVF,16,omit_first,48,15
+UWHVF,16,omit_second,48,37
+UWHVF,17,original,48,37
+UWHVF,17,omit_first,48,18
+UWHVF,17,omit_second,48,37
+UWHVF,18,original,48,37
+UWHVF,18,omit_first,48,21
+UWHVF,18,omit_second,48,37
+UWHVF,19,original,48,37
+UWHVF,19,omit_first,48,22
+UWHVF,19,omit_second,48,37
+UWHVF,20,original,48,37
+UWHVF,20,omit_first,48,24
+UWHVF,20,omit_second,48,37
+UWHVF,21,original,48,37
+UWHVF,21,omit_first,48,24
+UWHVF,21,omit_second,48,37
+UWHVF,22,original,48,37
+UWHVF,22,omit_first,48,28
+UWHVF,22,omit_second,48,37
+UWHVF,23,original,48,37
+UWHVF,23,omit_first,48,31
+UWHVF,23,omit_second,48,37
+UWHVF,24,original,48,37
+UWHVF,24,omit_first,48,34
+UWHVF,24,omit_second,48,37
+LEI progressing,0,original,26,0
+LEI progressing,0,omit_first,26,0
+LEI progressing,0,omit_second,26,0
+LEI progressing,1,original,26,0
+LEI progressing,1,omit_first,26,0
+LEI progressing,1,omit_second,26,0
+LEI progressing,2,original,26,0
+LEI progressing,2,omit_first,26,0
+LEI progressing,2,omit_second,26,0
+LEI progressing,3,original,26,0
+LEI progressing,3,omit_first,26,0
+LEI progressing,3,omit_second,26,0
+LEI progressing,4,original,26,0
+LEI progressing,4,omit_first,26,0
+LEI progressing,4,omit_second,26,0
+LEI progressing,5,original,26,0
+LEI progressing,5,omit_first,26,0
+LEI progressing,5,omit_second,26,0
+LEI progressing,6,original,26,18
+LEI progressing,6,omit_first,26,0
+LEI progressing,6,omit_second,26,18
+LEI progressing,7,original,26,18
+LEI progressing,7,omit_first,26,0
+LEI progressing,7,omit_second,26,18
+LEI progressing,8,original,26,18
+LEI progressing,8,omit_first,26,0
+LEI progressing,8,omit_second,26,18
+LEI progressing,9,original,26,18
+LEI progressing,9,omit_first,26,0
+LEI progressing,9,omit_second,26,18
+LEI progressing,10,original,26,18
+LEI progressing,10,omit_first,26,0
+LEI progressing,10,omit_second,26,18
+LEI progressing,11,original,26,18
+LEI progressing,11,omit_first,26,0
+LEI progressing,11,omit_second,26,18
+LEI progressing,12,original,26,18
+LEI progressing,12,omit_first,26,17
+LEI progressing,12,omit_second,26,18
+LEI progressing,13,original,26,18
+LEI progressing,13,omit_first,26,17
+LEI progressing,13,omit_second,26,18
+LEI progressing,14,original,26,18
+LEI progressing,14,omit_first,26,17
+LEI progressing,14,omit_second,26,18
+LEI progressing,15,original,26,18
+LEI progressing,15,omit_first,26,17
+LEI progressing,15,omit_second,26,18
+LEI progressing,16,original,26,18
+LEI progressing,16,omit_first,26,17
+LEI progressing,16,omit_second,26,18
+LEI progressing,17,original,26,18
+LEI progressing,17,omit_first,26,17
+LEI progressing,17,omit_second,26,18
+LEI progressing,18,original,26,18
+LEI progressing,18,omit_first,26,17
+LEI progressing,18,omit_second,26,18
+LEI progressing,19,original,26,18
+LEI progressing,19,omit_first,26,17
+LEI progressing,19,omit_second,26,18
+LEI progressing,20,original,26,18
+LEI progressing,20,omit_first,26,17
+LEI progressing,20,omit_second,26,18
+LEI progressing,21,original,26,18
+LEI progressing,21,omit_first,26,17
+LEI progressing,21,omit_second,26,18
+LEI progressing,22,original,26,18
+LEI progressing,22,omit_first,26,17
+LEI progressing,22,omit_second,26,18
+LEI progressing,23,original,26,18
+LEI progressing,23,omit_first,26,17
+LEI progressing,23,omit_second,26,18
+LEI progressing,24,original,26,18
+LEI progressing,24,omit_first,26,18
+LEI progressing,24,omit_second,26,19
+LEI stable,0,original,3,0
+LEI stable,0,omit_first,3,0
+LEI stable,0,omit_second,3,0
+LEI stable,1,original,3,0
+LEI stable,1,omit_first,3,0
+LEI stable,1,omit_second,3,0
+LEI stable,2,original,3,0
+LEI stable,2,omit_first,3,0
+LEI stable,2,omit_second,3,0
+LEI stable,3,original,3,0
+LEI stable,3,omit_first,3,0
+LEI stable,3,omit_second,3,0
+LEI stable,4,original,3,0
+LEI stable,4,omit_first,3,0
+LEI stable,4,omit_second,3,0
+LEI stable,5,original,3,0
+LEI stable,5,omit_first,3,0
+LEI stable,5,omit_second,3,0
+LEI stable,6,original,3,0
+LEI stable,6,omit_first,3,0
+LEI stable,6,omit_second,3,0
+LEI stable,7,original,3,0
+LEI stable,7,omit_first,3,0
+LEI stable,7,omit_second,3,0
+LEI stable,8,original,3,0
+LEI stable,8,omit_first,3,0
+LEI stable,8,omit_second,3,0
+LEI stable,9,original,3,0
+LEI stable,9,omit_first,3,0
+LEI stable,9,omit_second,3,0
+LEI stable,10,original,3,0
+LEI stable,10,omit_first,3,0
+LEI stable,10,omit_second,3,0
+LEI stable,11,original,3,0
+LEI stable,11,omit_first,3,0
+LEI stable,11,omit_second,3,0
+LEI stable,12,original,3,0
+LEI stable,12,omit_first,3,1
+LEI stable,12,omit_second,3,0
+LEI stable,13,original,3,0
+LEI stable,13,omit_first,3,1
+LEI stable,13,omit_second,3,0
+LEI stable,14,original,3,0
+LEI stable,14,omit_first,3,1
+LEI stable,14,omit_second,3,0
+LEI stable,15,original,3,0
+LEI stable,15,omit_first,3,1
+LEI stable,15,omit_second,3,0
+LEI stable,16,original,3,0
+LEI stable,16,omit_first,3,1
+LEI stable,16,omit_second,3,0
+LEI stable,17,original,3,0
+LEI stable,17,omit_first,3,1
+LEI stable,17,omit_second,3,0
+LEI stable,18,original,3,0
+LEI stable,18,omit_first,3,1
+LEI stable,18,omit_second,3,0
+LEI stable,19,original,3,0
+LEI stable,19,omit_first,3,1
+LEI stable,19,omit_second,3,0
+LEI stable,20,original,3,0
+LEI stable,20,omit_first,3,1
+LEI stable,20,omit_second,3,0
+LEI stable,21,original,3,0
+LEI stable,21,omit_first,3,1
+LEI stable,21,omit_second,3,0
+LEI stable,22,original,3,0
+LEI stable,22,omit_first,3,1
+LEI stable,22,omit_second,3,0
+LEI stable,23,original,3,0
+LEI stable,23,omit_first,3,1
+LEI stable,23,omit_second,3,0
+LEI stable,24,original,3,0
+LEI stable,24,omit_first,3,1
+LEI stable,24,omit_second,3,0
+Indiana,0,original,24,0
+Indiana,0,omit_first,24,0
+Indiana,0,omit_second,24,0
+Indiana,1,original,24,1
+Indiana,1,omit_first,24,0
+Indiana,1,omit_second,24,1
+Indiana,2,original,24,3
+Indiana,2,omit_first,24,0
+Indiana,2,omit_second,24,3
+Indiana,3,original,24,4
+Indiana,3,omit_first,24,0
+Indiana,3,omit_second,24,4
+Indiana,4,original,24,7
+Indiana,4,omit_first,24,1
+Indiana,4,omit_second,24,7
+Indiana,5,original,24,8
+Indiana,5,omit_first,24,1
+Indiana,5,omit_second,24,8
+Indiana,6,original,24,11
+Indiana,6,omit_first,24,3
+Indiana,6,omit_second,24,11
+Indiana,7,original,24,15
+Indiana,7,omit_first,24,6
+Indiana,7,omit_second,24,15
+Indiana,8,original,24,15
+Indiana,8,omit_first,24,6
+Indiana,8,omit_second,24,15
+Indiana,9,original,24,15
+Indiana,9,omit_first,24,6
+Indiana,9,omit_second,24,15
+Indiana,10,original,24,15
+Indiana,10,omit_first,24,6
+Indiana,10,omit_second,24,15
+Indiana,11,original,24,15
+Indiana,11,omit_first,24,8
+Indiana,11,omit_second,24,15
+Indiana,12,original,24,16
+Indiana,12,omit_first,24,8
+Indiana,12,omit_second,24,16
+Indiana,13,original,24,17
+Indiana,13,omit_first,24,9
+Indiana,13,omit_second,24,17
+Indiana,14,original,24,17
+Indiana,14,omit_first,24,9
+Indiana,14,omit_second,24,17
+Indiana,15,original,24,17
+Indiana,15,omit_first,24,12
+Indiana,15,omit_second,24,17
+Indiana,16,original,24,17
+Indiana,16,omit_first,24,13
+Indiana,16,omit_second,24,17
+Indiana,17,original,24,17
+Indiana,17,omit_first,24,13
+Indiana,17,omit_second,24,17
+Indiana,18,original,24,17
+Indiana,18,omit_first,24,13
+Indiana,18,omit_second,24,17
+Indiana,19,original,24,18
+Indiana,19,omit_first,24,14
+Indiana,19,omit_second,24,17
+Indiana,20,original,24,18
+Indiana,20,omit_first,24,14
+Indiana,20,omit_second,24,17
+Indiana,21,original,24,18
+Indiana,21,omit_first,24,16
+Indiana,21,omit_second,24,17
+Indiana,22,original,24,18
+Indiana,22,omit_first,24,16
+Indiana,22,omit_second,24,17
+Indiana,23,original,24,18
+Indiana,23,omit_first,24,16
+Indiana,23,omit_second,24,17
+Indiana,24,original,24,18
+Indiana,24,omit_first,24,16
+Indiana,24,omit_second,24,17

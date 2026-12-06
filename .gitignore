@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.venv/
+study/feasibility/
+study/figures/
+study/analysis/reproduced/

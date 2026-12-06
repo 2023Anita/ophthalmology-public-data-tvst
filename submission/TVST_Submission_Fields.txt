@@ -1,0 +1,13 @@
+Title: Omission of the First Retest After a Visual Field Deterioration Alert
+Running title: Visual Field Retest Omission
+Keywords: glaucoma, perimetry, visual fields, progression, retesting
+
+Purpose. To estimate how removing the first versus second retest after a visual field trend alert changes the proportion of eyes with algorithm-confirmed progression.
+
+Methods. We replayed full records and first- and second-retest omissions within each eye. The first alert was defined by a global mean sensitivity slope of −0.5 dB/year or worse with a two-sided P value below 0.05. The primary endpoint was the paired difference in the proportion of eyes with two consecutive qualifying trend results within 24 months. We used patient-cluster bootstrap intervals. The University of Washington Humphrey Visual Field dataset (UWHVF) was the primary sample.
+
+Results. In UWHVF, 48 eyes from 43 patients qualified. The alert was confirmed in 34 of 48 eyes after first-retest omission and in 37 of 48 after second-retest omission (−6.25 percentage points, 95% interval −19.15 to 6.52). In a supplementary Indiana cohort of patients with glaucoma, the counts were 16 of 24 and 17 of 24 (−4.17 percentage points, 95% interval −23.08 to 13.04). No GRAPE eye qualified. The comparisons combined differences in confirmation opportunities and retained measurements.
+
+Conclusions. Retest omission changed individual algorithm classifications in both directions. Sparse retesting limited equal-opportunity comparisons, and the net difference remained uncertain. The replay estimates algorithm behavior under record omission. Clinical effects of delayed retesting remain unknown.
+
+Translational Relevance. Assessments of visual field progression algorithms should account for the timing and number of available retests after an alert.

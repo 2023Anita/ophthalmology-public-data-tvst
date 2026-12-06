@@ -1,0 +1,34 @@
+cohort,analysis,all_eyes,sufficient_baseline,ever_alert,full_window_after_alert,two_post_alert_visits,included
+UWHVF,Primary,7428,2965,405,173,48,48
+UWHVF,12-month window,7428,2965,405,238,18,18
+UWHVF,18-month window,7428,2965,405,193,38,38
+UWHVF,36-month window,7428,2965,405,123,83,83
+UWHVF,Alpha 0.02,7428,2965,285,115,32,32
+UWHVF,Slope -1.0 dB/year,7428,2965,179,72,25,25
+UWHVF,Omissions within 180 days,7428,2965,405,173,48,14
+UWHVF,Common confirmation visits,7428,2965,405,173,48,4
+UWHVF,Mean total deviation,7428,2965,339,143,44,44
+UWHVF,Exclude UWHVF tests with MS >40 dB,7428,2955,407,174,48,48
+GRAPE,Primary,263,163,11,0,0,0
+GRAPE,12-month window,263,163,11,4,0,0
+GRAPE,18-month window,263,163,11,1,0,0
+GRAPE,36-month window,263,163,11,0,0,0
+GRAPE,Alpha 0.02,263,163,4,0,0,0
+GRAPE,Slope -1.0 dB/year,263,163,4,0,0,0
+GRAPE,Omissions within 180 days,263,163,11,0,0,0
+GRAPE,Common confirmation visits,263,163,11,0,0,0
+GRAPE,Retain floor code -1,263,163,11,0,0,0
+GRAPE,Exclude tests with floor codes,263,115,8,0,0,0
+LEI progressing,Primary,162,162,35,26,26,26
+LEI stable,Primary,162,162,3,3,3,3
+Indiana,Primary,153,140,30,28,24,24
+Indiana,12-month window,153,140,30,28,13,13
+Indiana,18-month window,153,140,30,28,18,18
+Indiana,36-month window,153,140,30,28,26,26
+Indiana,Alpha 0.02,153,140,24,23,21,21
+Indiana,Slope -1.0 dB/year,153,140,6,4,4,4
+Indiana,Omissions within 180 days,153,140,30,28,24,14
+Indiana,Common confirmation visits,153,140,30,28,24,11
+Indiana,Mean deviation,153,140,25,23,19,19
+Indiana,FP ≤15% per exam before same-day median,153,140,28,26,22,22
+Indiana,Eye-day maximum recorded FP ≤15%,153,140,28,26,22,22
